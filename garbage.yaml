@@ -1,0 +1,6 @@
+path: c:/work/Visual_Pollution_Detection/garbage_dataset
+train: images/train
+val: images/test
+
+nc: 1
+names: ['GARBAGE']
